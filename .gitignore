@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+_extract_tmp.json
+delta_todo.json
+en_latest.json
+en_prev.json
